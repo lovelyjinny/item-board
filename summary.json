@@ -2,9 +2,9 @@
  "board": "item-board",
  "stage": 1,
  "unit": "M",
- "asof": "2026-11-18",
- "generated": "2026-11-18 12:24:44",
- "source": "발주관리 11/16 08:19 · 직전 측정 11/17 대비",
+ "asof": "2026-11-24",
+ "generated": "2026-11-24 11:28:29",
+ "source": "발주관리 11/23 08:57 · 직전 측정 11/23 대비",
  "key": [
   {
    "name": "전체 매입 진척",
@@ -14,9 +14,9 @@
   },
   {
    "name": "조치 대상",
-   "value": 26,
+   "value": 24,
    "unit": "건",
-   "text": "26건"
+   "text": "24건"
   },
   {
    "name": "방치",
@@ -35,9 +35,9 @@
   },
   {
    "what": "신발(남성) 계획 재검토",
-   "size": 395,
+   "size": 394,
    "unit": "M",
-   "size_text": "395M",
+   "size_text": "394M",
    "deadline": null
   },
   {
@@ -48,17 +48,17 @@
    "deadline": null
   },
   {
-   "what": "패딩다운(여성) 계획 재검토",
-   "size": 231,
+   "what": "자켓(여성) 계획 재검토",
+   "size": 189,
    "unit": "M",
-   "size_text": "231M",
+   "size_text": "189M",
    "deadline": null
   },
   {
-   "what": "자켓(여성) 계획 재검토",
-   "size": 193,
+   "what": "반팔(남성) 계획 재검토",
+   "size": 102,
    "unit": "M",
-   "size_text": "193M",
+   "size_text": "102M",
    "deadline": null
   }
  ]
