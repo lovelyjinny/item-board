@@ -2,9 +2,9 @@
  "board": "item-board",
  "stage": 1,
  "unit": "M",
- "asof": "2026-12-31",
- "generated": "2026-12-31 11:32:19",
- "source": "발주관리 12/28 12:45 · 직전 측정 12/29 대비",
+ "asof": "2027-01-02",
+ "generated": "2027-01-02 11:22:15",
+ "source": "발주관리 12/28 12:45 · 직전 측정 12/31 대비",
  "key": [
   {
    "name": "전체 매입 진척",
@@ -14,51 +14,51 @@
   },
   {
    "name": "조치 대상",
-   "value": 28,
+   "value": 32,
    "unit": "건",
-   "text": "28건"
+   "text": "32건"
   },
   {
    "name": "방치",
-   "value": 11,
+   "value": 12,
    "unit": "건",
-   "text": "11건"
+   "text": "12건"
   }
  ],
  "blocked": [
   {
-   "what": "모자(잡화) 계획 재검토",
-   "size": 474,
-   "unit": "M",
-   "size_text": "474M",
-   "deadline": null
-  },
-  {
    "what": "신발(남성) 계획 재검토",
-   "size": 458,
+   "size": 518,
    "unit": "M",
-   "size_text": "458M",
+   "size_text": "518M",
    "deadline": null
   },
   {
-   "what": "지갑(잡화) 계획 재검토",
-   "size": 285,
+   "what": "모자(잡화) 계획 재검토",
+   "size": 475,
    "unit": "M",
-   "size_text": "285M",
+   "size_text": "475M",
    "deadline": null
   },
   {
    "what": "패딩다운(여성) 계획 재검토",
-   "size": 282,
+   "size": 329,
    "unit": "M",
-   "size_text": "282M",
+   "size_text": "329M",
+   "deadline": null
+  },
+  {
+   "what": "지갑(잡화) 계획 재검토",
+   "size": 291,
+   "unit": "M",
+   "size_text": "291M",
    "deadline": null
   },
   {
    "what": "자켓(여성) 계획 재검토",
-   "size": 220,
+   "size": 271,
    "unit": "M",
-   "size_text": "220M",
+   "size_text": "271M",
    "deadline": null
   }
  ]
